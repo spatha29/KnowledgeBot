@@ -115,28 +115,3 @@ The frontend can be deployed using AWS Amplify or any static hosting provider.
 Backend infrastructure (AWS Lambda, API Gateway, Amazon Q Business) is intentionally **excluded from this repository** for security and configuration control.
 
 ---
-
-## Security Notes
-
-* No credentials or secrets are included in this repository
-* Backend infrastructure and deployment scripts are excluded
-* Environment variables must be configured locally
-* Avoid exposing API endpoints publicly without proper protection
-
----
-
-## Project Scope
-
-This repository focuses on the **frontend application and user experience**.
-
-The backend infrastructure is:
-
-* environment-specific
-* not required for understanding the UI
-* excluded to prevent accidental exposure of sensitive configurations
-
----
-
-## License
-
-Add your preferred license here.
