@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build output
+build/
+dist/
+
+# Testing
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# AWS / deployment
+cdk.out/
+.aws/
+.serverless/
+
+# Python (if any tools/layers)
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+__MACOSX
+Thumbs.db
+template.json
+deploy.sh
+deploy_fixed.sh
+deploy_qbusiness.sh
+deploy1.sh
+DEPLOYMENT.md
+API_DOCUMENTATION.mdfrontend/src/test-feedback.js
+API_DOCUMENTATION.md

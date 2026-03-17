@@ -1,62 +1,142 @@
-# Disability Rights Texas - Amazon Q Business Integration
+# KnowledgeBot (Disability Rights Assistant)
 
-A web application that integrates Amazon Q Business to provide AI-powered assistance for disability rights information and resources.
+KnowledgeBot is an AI-powered web assistant designed to help users explore **disability rights information, services, and resources** through a conversational interface.
 
-## Project Overview
+The application leverages modern frontend technologies and integrates with an AI backend (Amazon Q Business) to provide intelligent, context-aware responses.
 
-This project creates an accessible chatbot interface powered by Amazon Q Business that helps users find information about disability rights, services, and resources provided by Disability Rights Texas. The application includes:
+---
 
-- AI-powered chat interface using Amazon Q Business
-- Document and website knowledge base integration
-- Feedback mechanism for responses
-- Accessibility features
+## Overview
+
+This project focuses on building an **accessible, user-friendly chatbot interface** that enables users to:
+
+* ask questions about disability rights
+* navigate available resources
+* receive AI-generated responses based on curated knowledge sources
+
+The system is designed with **accessibility and simplicity** in mind.
+
+---
+
+## Features
+
+### AI-Powered Chat Interface
+
+Interactive chatbot that provides contextual responses to user queries.
+
+### Knowledge-Based Responses
+
+Answers are generated using structured knowledge sources (documents and web content).
+
+### Feedback Mechanism
+
+Users can provide feedback on responses to improve system performance.
+
+### Accessibility-Focused Design
+
+UI components are designed to be usable by a wide range of users, including those with disabilities.
+
+---
+
+## Tech Stack
+
+### Frontend
+
+* React.js
+* JavaScript
+* Material UI (UI components)
+
+### Backend (Not included in this public repo)
+
+* AWS Lambda
+* API Gateway
+* Amazon Q Business
+
+### Deployment
+
+* AWS Amplify (Frontend)
+* AWS CloudFormation (Backend – excluded from this repo)
+
+---
 
 ## Repository Structure
 
 ```
-/
+KnowledgeBot/
 ├── frontend/               # React frontend application
-│   ├── public/             # Public assets
+│   ├── public/             # Static assets
 │   ├── src/                # Source code
-│   │   ├── Assets/         # Images and SVG files
-│   │   ├── Components/     # React components
-│   │   ├── services/       # API services
-│   │   └── utilities/      # Helper functions and contexts
-│   ├── .env                # Environment variables
-│   └── package.json        # Dependencies
-├── DEPLOYMENT.md           # Deployment instructions
-└── template.json           # CloudFormation template for backend
+│   │   ├── Assets/         # Images and icons
+│   │   ├── Components/     # UI components
+│   │   ├── services/       # API integration layer
+│   │   └── utilities/      # Helper functions
+│   ├── package.json
+│   └── .gitignore
+│
+├── docs/                   # Supporting documentation
+├── buildspec.yml           # Build configuration
+└── README.md
 ```
 
-## Features
-
-- **AI-Powered Chat**: Utilizes Amazon Q Business to answer questions about disability rights
-- **Document Knowledge Base**: Integrates with S3-stored documents and website content
-- **Feedback System**: Allows users to rate responses for continuous improvement
-- **Accessibility**: Built with accessibility in mind for users with disabilities
-
-## Technology Stack
-
-- **Frontend**: React.js
-- **Backend**: AWS Lambda, API Gateway
-- **AI Service**: Amazon Q Business
-- **Data Sources**: S3 documents, Web crawler
-- **Deployment**: AWS CloudFormation, AWS Amplify
+---
 
 ## Getting Started
 
-1. See [DEPLOYMENT.md](DEPLOYMENT.md) for detailed setup instructions
-2. Configure Amazon Q Business as described in the deployment guide
-3. Deploy the backend using CloudFormation
-4. Set up and deploy the frontend using AWS Amplify
+### 1. Clone the repository
 
-## Development
+```bash
+git clone https://github.com/spatha29/KnowledgeBot.git
+cd KnowledgeBot
+```
 
-To run the application locally:
+---
+
+### 2. Setup Frontend
 
 ```bash
 cd frontend
 npm install
-# Create .env file with required environment variables
 npm start
 ```
+
+The app will run on:
+
+```
+http://localhost:3000
+```
+
+---
+
+
+## Deployment
+
+The frontend can be deployed using AWS Amplify or any static hosting provider.
+
+Backend infrastructure (AWS Lambda, API Gateway, Amazon Q Business) is intentionally **excluded from this repository** for security and configuration control.
+
+---
+
+## Security Notes
+
+* No credentials or secrets are included in this repository
+* Backend infrastructure and deployment scripts are excluded
+* Environment variables must be configured locally
+* Avoid exposing API endpoints publicly without proper protection
+
+---
+
+## Project Scope
+
+This repository focuses on the **frontend application and user experience**.
+
+The backend infrastructure is:
+
+* environment-specific
+* not required for understanding the UI
+* excluded to prevent accidental exposure of sensitive configurations
+
+---
+
+## License
+
+Add your preferred license here.
